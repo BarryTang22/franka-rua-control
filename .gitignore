@@ -1,0 +1,24 @@
+# Your ChatGPT sign-in for Codex. Never commit it.
+.codex_home
+
+# Fetched by the set-up
+.venv
+.venv.incomplete-*
+.codex_program
+.codex_program.fetching
+third_party
+
+# Written by runs and checks
+outputs
+
+# Keys kept in files
+.env
+.env.*
+*.key
+*.pem
+
+__pycache__
+*.pyc
+.DS_Store
+.idea
+.vscode
